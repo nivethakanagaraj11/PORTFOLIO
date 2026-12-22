@@ -1,0 +1,261 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090711;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #110d1c;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span, h1 span, h2 span {
+    color: #b57aff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c38aff;
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.welcome, .small-title {
+    color: #bd8aff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+h1 {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: #d1c2e8;
+}
+
+.hero-content > p:not(.welcome) {
+    color: #aaa3b8;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 20px;
+    margin: 5px;
+    border-radius: 7px;
+    text-decoration: none;
+    color: white;
+    background: #873fca;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b477ed;
+    transform: translateY(-4px);
+}
+
+.btn.outline {
+    background: transparent;
+    border: 1px solid #a66bdc;
+}
+
+.profile {
+    width: 250px;
+    height: 300px;
+    border: 3px solid #a66bdc;
+    border-radius: 130px 130px 25px 25px;
+    overflow: hidden;
+    background: #211632;
+    flex-shrink: 0;
+    box-shadow: 0 0 35px #873fca55;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#initials {
+    display: none;
+    width: 100%;
+    height: 100%;
+    place-items: center;
+    font-size: 65px;
+    color: #c69aff;
+    font-weight: bold;
+}
+
+.about-box, .contact-box {
+    background: #171124;
+    border: 1px solid #39254f;
+    padding: 30px;
+    border-radius: 15px;
+    line-height: 1.9;
+    color: #c4bbd1;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.details div {
+    background: #171124;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #30213f;
+}
+
+.details b {
+    color: #bd8aff;
+}
+
+.details p {
+    margin-top: 8px;
+    color: #c4bbd1;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card, .project-card {
+    background: #171124;
+    border: 1px solid #39254f;
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover, .project-card:hover {
+    transform: translateY(-8px);
+    border-color: #b57aff;
+    box-shadow: 0 10px 30px #873fca22;
+}
+
+.card h3 {
+    color: #c18bff;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.card p, .project-card p {
+    color: #aaa3b8;
+    line-height: 1.7;
+}
+
+.project-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+}
+
+.contact-box a {
+    color: #c18bff;
+    display: inline-block;
+    margin: 8px 0 20px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #110d1c;
+    color: #aaa3b8;
+    font-size: 13px;
+}
+
+footer a {
+    color: #bd8aff;
+    text-decoration: none;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .hero-content > p:not(.welcome) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .details, .cards {
+        grid-template-columns: 1fr;
+    }
+}
